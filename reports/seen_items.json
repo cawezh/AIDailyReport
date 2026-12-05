@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
-    "https://github.com/jingyaogong/minimind",
-    "https://github.com/HKUDS/CLI-Anything",
-    "https://www.producthunt.com/products/wanaka-studio/launches/wanaka-studio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2611.41910",
     "https://github.com/godotengine/godot-demo-projects",
     "https://github.com/openvinotoolkit/openvino",
     "https://github.com/google-labs-code/stitch-skills",
@@ -14,14 +9,14 @@
     "https://github.com/cathrynlavery/diagram-design",
     "https://github.com/Tracer-Cloud/opensre",
     "https://www.producthunt.com/products/rankspot/launches/rankspot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.04361"
+    "https://arxiv.org/abs/2612.04361",
+    "https://github.com/RodZill4/material-maker",
+    "https://github.com/BitterSecurity/Decepticon",
+    "https://github.com/ravindu644/Droidspaces-OSS",
+    "https://www.producthunt.com/products/alsona/launches/alsona?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.06319"
   ],
   "records": {
-    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills": "2026-12-01",
-    "https://github.com/jingyaogong/minimind": "2026-12-01",
-    "https://github.com/HKUDS/CLI-Anything": "2026-12-01",
-    "https://www.producthunt.com/products/wanaka-studio/launches/wanaka-studio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-01",
-    "https://arxiv.org/abs/2611.41910": "2026-12-01",
     "https://github.com/godotengine/godot-demo-projects": "2026-12-02",
     "https://github.com/openvinotoolkit/openvino": "2026-12-02",
     "https://github.com/google-labs-code/stitch-skills": "2026-12-02",
@@ -31,6 +26,11 @@
     "https://github.com/cathrynlavery/diagram-design": "2026-12-04",
     "https://github.com/Tracer-Cloud/opensre": "2026-12-04",
     "https://www.producthunt.com/products/rankspot/launches/rankspot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-04",
-    "https://arxiv.org/abs/2612.04361": "2026-12-04"
+    "https://arxiv.org/abs/2612.04361": "2026-12-04",
+    "https://github.com/RodZill4/material-maker": "2026-12-05",
+    "https://github.com/BitterSecurity/Decepticon": "2026-12-05",
+    "https://github.com/ravindu644/Droidspaces-OSS": "2026-12-05",
+    "https://www.producthunt.com/products/alsona/launches/alsona?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-05",
+    "https://arxiv.org/abs/2612.06319": "2026-12-05"
   }
 }
