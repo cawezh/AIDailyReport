@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/godotengine/godot-demo-projects",
-    "https://github.com/openvinotoolkit/openvino",
-    "https://github.com/google-labs-code/stitch-skills",
-    "https://www.producthunt.com/products/producthunt/launches/product-hunt-mcp-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.02456",
     "https://github.com/godotengine/godot",
     "https://github.com/cathrynlavery/diagram-design",
     "https://github.com/Tracer-Cloud/opensre",
@@ -14,14 +9,14 @@
     "https://github.com/BitterSecurity/Decepticon",
     "https://github.com/ravindu644/Droidspaces-OSS",
     "https://www.producthunt.com/products/alsona/launches/alsona?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.06319"
+    "https://arxiv.org/abs/2612.06319",
+    "https://github.com/godotengine/godot-docs",
+    "https://github.com/Niko1221/Strata",
+    "https://github.com/Infisical/infisical",
+    "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.07968"
   ],
   "records": {
-    "https://github.com/godotengine/godot-demo-projects": "2026-12-02",
-    "https://github.com/openvinotoolkit/openvino": "2026-12-02",
-    "https://github.com/google-labs-code/stitch-skills": "2026-12-02",
-    "https://www.producthunt.com/products/producthunt/launches/product-hunt-mcp-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-02",
-    "https://arxiv.org/abs/2612.02456": "2026-12-02",
     "https://github.com/godotengine/godot": "2026-12-04",
     "https://github.com/cathrynlavery/diagram-design": "2026-12-04",
     "https://github.com/Tracer-Cloud/opensre": "2026-12-04",
@@ -31,6 +26,11 @@
     "https://github.com/BitterSecurity/Decepticon": "2026-12-05",
     "https://github.com/ravindu644/Droidspaces-OSS": "2026-12-05",
     "https://www.producthunt.com/products/alsona/launches/alsona?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-05",
-    "https://arxiv.org/abs/2612.06319": "2026-12-05"
+    "https://arxiv.org/abs/2612.06319": "2026-12-05",
+    "https://github.com/godotengine/godot-docs": "2026-12-07",
+    "https://github.com/Niko1221/Strata": "2026-12-07",
+    "https://github.com/Infisical/infisical": "2026-12-07",
+    "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-07",
+    "https://arxiv.org/abs/2612.07968": "2026-12-07"
   }
 }
