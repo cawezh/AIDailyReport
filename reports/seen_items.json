@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/RodZill4/material-maker",
-    "https://github.com/BitterSecurity/Decepticon",
-    "https://github.com/ravindu644/Droidspaces-OSS",
-    "https://www.producthunt.com/products/alsona/launches/alsona?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.06319",
     "https://github.com/godotengine/godot-docs",
     "https://github.com/Niko1221/Strata",
     "https://github.com/Infisical/infisical",
@@ -14,14 +9,14 @@
     "https://github.com/RinDig/icm-architect",
     "https://github.com/helm/helm",
     "https://www.producthunt.com/products/producthunt/launches/product-hunt-mcp-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.11712"
+    "https://arxiv.org/abs/2612.11712",
+    "https://github.com/godotengine/godot",
+    "https://github.com/unslothai/unsloth",
+    "https://github.com/magnitudedev/magnitude",
+    "https://www.producthunt.com/products/rankspot/launches/rankspot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.13701"
   ],
   "records": {
-    "https://github.com/RodZill4/material-maker": "2026-12-05",
-    "https://github.com/BitterSecurity/Decepticon": "2026-12-05",
-    "https://github.com/ravindu644/Droidspaces-OSS": "2026-12-05",
-    "https://www.producthunt.com/products/alsona/launches/alsona?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-05",
-    "https://arxiv.org/abs/2612.06319": "2026-12-05",
     "https://github.com/godotengine/godot-docs": "2026-12-07",
     "https://github.com/Niko1221/Strata": "2026-12-07",
     "https://github.com/Infisical/infisical": "2026-12-07",
@@ -31,6 +26,11 @@
     "https://github.com/RinDig/icm-architect": "2026-12-08",
     "https://github.com/helm/helm": "2026-12-08",
     "https://www.producthunt.com/products/producthunt/launches/product-hunt-mcp-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-08",
-    "https://arxiv.org/abs/2612.11712": "2026-12-08"
+    "https://arxiv.org/abs/2612.11712": "2026-12-08",
+    "https://github.com/godotengine/godot": "2026-12-09",
+    "https://github.com/unslothai/unsloth": "2026-12-09",
+    "https://github.com/magnitudedev/magnitude": "2026-12-09",
+    "https://www.producthunt.com/products/rankspot/launches/rankspot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-09",
+    "https://arxiv.org/abs/2612.13701": "2026-12-09"
   }
 }
