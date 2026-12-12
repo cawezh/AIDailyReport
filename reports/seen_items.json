@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
-    "https://github.com/RinDig/icm-architect",
-    "https://github.com/helm/helm",
-    "https://www.producthunt.com/products/producthunt/launches/product-hunt-mcp-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.11712",
     "https://github.com/godotengine/godot",
     "https://github.com/unslothai/unsloth",
     "https://github.com/magnitudedev/magnitude",
@@ -19,14 +14,14 @@
     "https://github.com/cloudflare/security-audit-skill",
     "https://github.com/koala73/worldmonitor",
     "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.17347"
+    "https://arxiv.org/abs/2612.17347",
+    "https://github.com/godotengine/godot-demo-projects",
+    "https://github.com/CopilotKit/OpenBot",
+    "https://github.com/BaaRai/ARTEX",
+    "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.17346"
   ],
   "records": {
-    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills": "2026-12-08",
-    "https://github.com/RinDig/icm-architect": "2026-12-08",
-    "https://github.com/helm/helm": "2026-12-08",
-    "https://www.producthunt.com/products/producthunt/launches/product-hunt-mcp-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-08",
-    "https://arxiv.org/abs/2612.11712": "2026-12-08",
     "https://github.com/godotengine/godot": "2026-12-09",
     "https://github.com/unslothai/unsloth": "2026-12-09",
     "https://github.com/magnitudedev/magnitude": "2026-12-09",
@@ -41,6 +36,11 @@
     "https://github.com/cloudflare/security-audit-skill": "2026-12-11",
     "https://github.com/koala73/worldmonitor": "2026-12-11",
     "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-11",
-    "https://arxiv.org/abs/2612.17347": "2026-12-11"
+    "https://arxiv.org/abs/2612.17347": "2026-12-11",
+    "https://github.com/godotengine/godot-demo-projects": "2026-12-12",
+    "https://github.com/CopilotKit/OpenBot": "2026-12-12",
+    "https://github.com/BaaRai/ARTEX": "2026-12-12",
+    "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-12",
+    "https://arxiv.org/abs/2612.17346": "2026-12-12"
   }
 }
