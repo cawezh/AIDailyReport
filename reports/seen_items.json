@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/mksglu/context-mode",
-    "https://github.com/cloudflare/security-audit-skill",
-    "https://github.com/koala73/worldmonitor",
-    "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.17347",
     "https://github.com/godotengine/godot-demo-projects",
     "https://github.com/CopilotKit/OpenBot",
     "https://github.com/BaaRai/ARTEX",
@@ -14,14 +9,14 @@
     "https://github.com/heygen-com/hyperframes",
     "https://github.com/abhinavxd/libredesk",
     "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.19038"
+    "https://arxiv.org/abs/2612.19038",
+    "https://github.com/godotengine/godot",
+    "https://github.com/BitterSecurity/Decepticon",
+    "https://github.com/horizon-rust/horizon",
+    "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.22962"
   ],
   "records": {
-    "https://github.com/mksglu/context-mode": "2026-12-11",
-    "https://github.com/cloudflare/security-audit-skill": "2026-12-11",
-    "https://github.com/koala73/worldmonitor": "2026-12-11",
-    "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-11",
-    "https://arxiv.org/abs/2612.17347": "2026-12-11",
     "https://github.com/godotengine/godot-demo-projects": "2026-12-12",
     "https://github.com/CopilotKit/OpenBot": "2026-12-12",
     "https://github.com/BaaRai/ARTEX": "2026-12-12",
@@ -31,6 +26,11 @@
     "https://github.com/heygen-com/hyperframes": "2026-12-14",
     "https://github.com/abhinavxd/libredesk": "2026-12-14",
     "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-14",
-    "https://arxiv.org/abs/2612.19038": "2026-12-14"
+    "https://arxiv.org/abs/2612.19038": "2026-12-14",
+    "https://github.com/godotengine/godot": "2026-12-15",
+    "https://github.com/BitterSecurity/Decepticon": "2026-12-15",
+    "https://github.com/horizon-rust/horizon": "2026-12-15",
+    "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-15",
+    "https://arxiv.org/abs/2612.22962": "2026-12-15"
   }
 }
