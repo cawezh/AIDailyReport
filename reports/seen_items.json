@@ -14,7 +14,12 @@
     "https://github.com/openai/plugins",
     "https://github.com/danieldaeschle/rusty-teams",
     "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.25148"
+    "https://arxiv.org/abs/2612.25148",
+    "https://github.com/heroiclabs/nakama",
+    "https://github.com/shanraisshan/claude-code-best-practice",
+    "https://github.com/Zaneris/passenger",
+    "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.27231"
   ],
   "records": {
     "https://github.com/godotengine/godot-docs": "2026-12-14",
@@ -31,6 +36,11 @@
     "https://github.com/openai/plugins": "2026-12-16",
     "https://github.com/danieldaeschle/rusty-teams": "2026-12-16",
     "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-16",
-    "https://arxiv.org/abs/2612.25148": "2026-12-16"
+    "https://arxiv.org/abs/2612.25148": "2026-12-16",
+    "https://github.com/heroiclabs/nakama": "2026-12-17",
+    "https://github.com/shanraisshan/claude-code-best-practice": "2026-12-17",
+    "https://github.com/Zaneris/passenger": "2026-12-17",
+    "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-17",
+    "https://arxiv.org/abs/2612.27231": "2026-12-17"
   }
 }
