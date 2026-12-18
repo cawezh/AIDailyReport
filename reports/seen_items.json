@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/godotengine/godot-docs",
-    "https://github.com/heygen-com/hyperframes",
-    "https://github.com/abhinavxd/libredesk",
-    "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.19038",
     "https://github.com/godotengine/godot",
     "https://github.com/BitterSecurity/Decepticon",
     "https://github.com/horizon-rust/horizon",
@@ -19,14 +14,14 @@
     "https://github.com/shanraisshan/claude-code-best-practice",
     "https://github.com/Zaneris/passenger",
     "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.27231"
+    "https://arxiv.org/abs/2612.27231",
+    "https://github.com/Orama-Interactive/Pixelorama",
+    "https://github.com/google-gemini/gemini-skills",
+    "https://github.com/gofiber/fiber",
+    "https://www.producthunt.com/products/hicreator/launches/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.29450"
   ],
   "records": {
-    "https://github.com/godotengine/godot-docs": "2026-12-14",
-    "https://github.com/heygen-com/hyperframes": "2026-12-14",
-    "https://github.com/abhinavxd/libredesk": "2026-12-14",
-    "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-14",
-    "https://arxiv.org/abs/2612.19038": "2026-12-14",
     "https://github.com/godotengine/godot": "2026-12-15",
     "https://github.com/BitterSecurity/Decepticon": "2026-12-15",
     "https://github.com/horizon-rust/horizon": "2026-12-15",
@@ -41,6 +36,11 @@
     "https://github.com/shanraisshan/claude-code-best-practice": "2026-12-17",
     "https://github.com/Zaneris/passenger": "2026-12-17",
     "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-17",
-    "https://arxiv.org/abs/2612.27231": "2026-12-17"
+    "https://arxiv.org/abs/2612.27231": "2026-12-17",
+    "https://github.com/Orama-Interactive/Pixelorama": "2026-12-18",
+    "https://github.com/google-gemini/gemini-skills": "2026-12-18",
+    "https://github.com/gofiber/fiber": "2026-12-18",
+    "https://www.producthunt.com/products/hicreator/launches/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-18",
+    "https://arxiv.org/abs/2612.29450": "2026-12-18"
   }
 }
