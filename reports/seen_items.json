@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/godotengine/godot",
-    "https://github.com/BitterSecurity/Decepticon",
-    "https://github.com/horizon-rust/horizon",
-    "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.22962",
     "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
     "https://github.com/openai/plugins",
     "https://github.com/danieldaeschle/rusty-teams",
@@ -19,14 +14,14 @@
     "https://github.com/google-gemini/gemini-skills",
     "https://github.com/gofiber/fiber",
     "https://www.producthunt.com/products/hicreator/launches/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.29450"
+    "https://arxiv.org/abs/2612.29450",
+    "https://github.com/godotengine/godot-docs",
+    "https://github.com/Leonxlnx/cinetic",
+    "https://github.com/obra/superpowers",
+    "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.29449"
   ],
   "records": {
-    "https://github.com/godotengine/godot": "2026-12-15",
-    "https://github.com/BitterSecurity/Decepticon": "2026-12-15",
-    "https://github.com/horizon-rust/horizon": "2026-12-15",
-    "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-15",
-    "https://arxiv.org/abs/2612.22962": "2026-12-15",
     "https://github.com/gamedev-skills/awesome-gamedev-agent-skills": "2026-12-16",
     "https://github.com/openai/plugins": "2026-12-16",
     "https://github.com/danieldaeschle/rusty-teams": "2026-12-16",
@@ -41,6 +36,11 @@
     "https://github.com/google-gemini/gemini-skills": "2026-12-18",
     "https://github.com/gofiber/fiber": "2026-12-18",
     "https://www.producthunt.com/products/hicreator/launches/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-18",
-    "https://arxiv.org/abs/2612.29450": "2026-12-18"
+    "https://arxiv.org/abs/2612.29450": "2026-12-18",
+    "https://github.com/godotengine/godot-docs": "2026-12-19",
+    "https://github.com/Leonxlnx/cinetic": "2026-12-19",
+    "https://github.com/obra/superpowers": "2026-12-19",
+    "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-19",
+    "https://arxiv.org/abs/2612.29449": "2026-12-19"
   }
 }
