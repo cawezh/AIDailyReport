@@ -14,7 +14,12 @@
     "https://github.com/deepseek-ai/3FS",
     "https://github.com/NVIDIA/NOCA",
     "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.37754"
+    "https://arxiv.org/abs/2612.37754",
+    "https://github.com/Orama-Interactive/Pixelorama",
+    "https://github.com/vllm-project/vllm",
+    "https://github.com/apache/kafka",
+    "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.39768"
   ],
   "records": {
     "https://github.com/godotengine/godot": "2026-12-21",
@@ -31,6 +36,11 @@
     "https://github.com/deepseek-ai/3FS": "2026-12-23",
     "https://github.com/NVIDIA/NOCA": "2026-12-23",
     "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-23",
-    "https://arxiv.org/abs/2612.37754": "2026-12-23"
+    "https://arxiv.org/abs/2612.37754": "2026-12-23",
+    "https://github.com/Orama-Interactive/Pixelorama": "2026-12-24",
+    "https://github.com/vllm-project/vllm": "2026-12-24",
+    "https://github.com/apache/kafka": "2026-12-24",
+    "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-24",
+    "https://arxiv.org/abs/2612.39768": "2026-12-24"
   }
 }
