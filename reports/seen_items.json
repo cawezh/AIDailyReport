@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/godotengine/godot",
-    "https://github.com/ag-ui-protocol/ag-ui",
-    "https://github.com/HiveForensics-AI/knolo-core",
-    "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.31362",
     "https://github.com/heroiclabs/nakama",
     "https://github.com/sickn33/agentic-awesome-skills",
     "https://github.com/debpalash/VoiceStudio",
@@ -19,14 +14,14 @@
     "https://github.com/vllm-project/vllm",
     "https://github.com/apache/kafka",
     "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.39768"
+    "https://arxiv.org/abs/2612.39768",
+    "https://github.com/anthropics/sandbox-runtime",
+    "https://github.com/google-gemini/demolab",
+    "https://github.com/earendil-works/pi",
+    "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.41457"
   ],
   "records": {
-    "https://github.com/godotengine/godot": "2026-12-21",
-    "https://github.com/ag-ui-protocol/ag-ui": "2026-12-21",
-    "https://github.com/HiveForensics-AI/knolo-core": "2026-12-21",
-    "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-21",
-    "https://arxiv.org/abs/2612.31362": "2026-12-21",
     "https://github.com/heroiclabs/nakama": "2026-12-22",
     "https://github.com/sickn33/agentic-awesome-skills": "2026-12-22",
     "https://github.com/debpalash/VoiceStudio": "2026-12-22",
@@ -41,6 +36,11 @@
     "https://github.com/vllm-project/vllm": "2026-12-24",
     "https://github.com/apache/kafka": "2026-12-24",
     "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-24",
-    "https://arxiv.org/abs/2612.39768": "2026-12-24"
+    "https://arxiv.org/abs/2612.39768": "2026-12-24",
+    "https://github.com/anthropics/sandbox-runtime": "2026-12-25",
+    "https://github.com/google-gemini/demolab": "2026-12-25",
+    "https://github.com/earendil-works/pi": "2026-12-25",
+    "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-25",
+    "https://arxiv.org/abs/2612.41457": "2026-12-25"
   }
 }
