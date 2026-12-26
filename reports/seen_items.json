@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/heroiclabs/nakama",
-    "https://github.com/sickn33/agentic-awesome-skills",
-    "https://github.com/debpalash/VoiceStudio",
-    "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.34804",
     "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
     "https://github.com/deepseek-ai/3FS",
     "https://github.com/NVIDIA/NOCA",
@@ -19,14 +14,14 @@
     "https://github.com/google-gemini/demolab",
     "https://github.com/earendil-works/pi",
     "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.41457"
+    "https://arxiv.org/abs/2612.41457",
+    "https://github.com/pydantic/monty",
+    "https://github.com/ccch1mneyyy/dsh-Go",
+    "https://github.com/armanlife/arman-vpn-client",
+    "https://www.producthunt.com/products/hicreator/launches/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.41456"
   ],
   "records": {
-    "https://github.com/heroiclabs/nakama": "2026-12-22",
-    "https://github.com/sickn33/agentic-awesome-skills": "2026-12-22",
-    "https://github.com/debpalash/VoiceStudio": "2026-12-22",
-    "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-22",
-    "https://arxiv.org/abs/2612.34804": "2026-12-22",
     "https://github.com/gamedev-skills/awesome-gamedev-agent-skills": "2026-12-23",
     "https://github.com/deepseek-ai/3FS": "2026-12-23",
     "https://github.com/NVIDIA/NOCA": "2026-12-23",
@@ -41,6 +36,11 @@
     "https://github.com/google-gemini/demolab": "2026-12-25",
     "https://github.com/earendil-works/pi": "2026-12-25",
     "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-25",
-    "https://arxiv.org/abs/2612.41457": "2026-12-25"
+    "https://arxiv.org/abs/2612.41457": "2026-12-25",
+    "https://github.com/pydantic/monty": "2026-12-26",
+    "https://github.com/ccch1mneyyy/dsh-Go": "2026-12-26",
+    "https://github.com/armanlife/arman-vpn-client": "2026-12-26",
+    "https://www.producthunt.com/products/hicreator/launches/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-26",
+    "https://arxiv.org/abs/2612.41456": "2026-12-26"
   }
 }
