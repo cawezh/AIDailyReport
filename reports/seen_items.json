@@ -13,7 +13,12 @@
     "https://github.com/BitterSecurity/Decepticon",
     "https://github.com/infiniflow/ragflow",
     "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.47191"
+    "https://arxiv.org/abs/2612.47191",
+    "https://github.com/scenario-labs/skills",
+    "https://github.com/OpenBMB/VoxCPM",
+    "https://github.com/obra/superpowers",
+    "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.49156"
   ],
   "records": {
     "https://github.com/godotengine/godot": "2026-12-28",
@@ -29,6 +34,11 @@
     "https://github.com/BitterSecurity/Decepticon": "2026-12-30",
     "https://github.com/infiniflow/ragflow": "2026-12-30",
     "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-30",
-    "https://arxiv.org/abs/2612.47191": "2026-12-30"
+    "https://arxiv.org/abs/2612.47191": "2026-12-30",
+    "https://github.com/scenario-labs/skills": "2026-12-31",
+    "https://github.com/OpenBMB/VoxCPM": "2026-12-31",
+    "https://github.com/obra/superpowers": "2026-12-31",
+    "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-31",
+    "https://arxiv.org/abs/2612.49156": "2026-12-31"
   }
 }
