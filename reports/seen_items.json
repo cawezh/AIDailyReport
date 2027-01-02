@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
-    "https://github.com/thisnick/agent-wechat",
-    "https://github.com/NVIDIA/warp",
-    "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.45210",
     "https://github.com/RodZill4/material-maker",
     "https://github.com/BitterSecurity/Decepticon",
     "https://github.com/infiniflow/ragflow",
@@ -19,14 +14,14 @@
     "https://github.com/opendatalab/MinerU",
     "https://github.com/bytedance/deer-flow",
     "https://www.producthunt.com/products/layer-4/launches/layerpx?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
-    "https://arxiv.org/abs/2612.51184"
+    "https://arxiv.org/abs/2612.51184",
+    "https://github.com/godotengine/godot",
+    "https://github.com/unslothai/unsloth",
+    "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "https://www.producthunt.com/products/hicreator/launches/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29",
+    "https://arxiv.org/abs/2612.51150"
   ],
   "records": {
-    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills": "2026-12-29",
-    "https://github.com/thisnick/agent-wechat": "2026-12-29",
-    "https://github.com/NVIDIA/warp": "2026-12-29",
-    "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2026-12-29",
-    "https://arxiv.org/abs/2612.45210": "2026-12-29",
     "https://github.com/RodZill4/material-maker": "2026-12-30",
     "https://github.com/BitterSecurity/Decepticon": "2026-12-30",
     "https://github.com/infiniflow/ragflow": "2026-12-30",
@@ -41,6 +36,11 @@
     "https://github.com/opendatalab/MinerU": "2027-01-01",
     "https://github.com/bytedance/deer-flow": "2027-01-01",
     "https://www.producthunt.com/products/layer-4/launches/layerpx?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2027-01-01",
-    "https://arxiv.org/abs/2612.51184": "2027-01-01"
+    "https://arxiv.org/abs/2612.51184": "2027-01-01",
+    "https://github.com/godotengine/godot": "2027-01-02",
+    "https://github.com/unslothai/unsloth": "2027-01-02",
+    "https://github.com/physicsdolphin/nv-uefi-unlocker": "2027-01-02",
+    "https://www.producthunt.com/products/hicreator/launches/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Daily+Report+%28ID%3A+286303%29": "2027-01-02",
+    "https://arxiv.org/abs/2612.51150": "2027-01-02"
   }
 }
